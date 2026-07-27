@@ -60,9 +60,9 @@
 |:---:|:---:|:---:|
 | Zero-delay messaging powered by WebSockets & Socket.IO | JWT-based secure sign-up, sign-in & session management | Customize name, email & profile picture |
 
-| 📡 Online Presence | 📎 Media Sharing | 🔒 End-to-End Encryption |
+| 📡 Online Presence | 📎 Media Sharing | 🗄️ Persistent History |
 |:---:|:---:|:---:|
-| Live online/offline indicators with "Online Only" filter | Share images & videos directly in chat | Built-in support for private, encrypted conversations |
+| Live online/offline indicators with "Online Only" filter | Share images & videos directly in chat | Full conversation history stored in MongoDB |
 
 </div>
 
@@ -238,6 +238,3 @@ Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for more infor
 
 <sub>Built with ❤️ and JavaScript — Blink Chat App © 2025</sub>
 </div>
-
-
-
